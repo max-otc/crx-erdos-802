@@ -1,4 +1,8 @@
-import OAI.Combinatorics.CliqueFree.EdgeState
+module
+
+public import OAI.Combinatorics.CliqueFree.EdgeState
+
+@[expose] public section
 
 namespace OAI
 

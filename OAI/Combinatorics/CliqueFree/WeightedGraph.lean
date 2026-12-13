@@ -1,4 +1,8 @@
-import OAI.Combinatorics.CliqueFree.Numerical
+module
+
+public import OAI.Combinatorics.CliqueFree.Numerical
+
+@[expose] public section
 
 namespace OAI
 

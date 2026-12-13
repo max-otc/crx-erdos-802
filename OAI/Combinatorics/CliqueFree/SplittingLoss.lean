@@ -1,6 +1,10 @@
-import OAI.Combinatorics.CliqueFree.Splitting
-import OAI.Combinatorics.CliqueFree.WalkCoupling
-import OAI.Combinatorics.CliqueFree.FiniteCoupling
+module
+
+public import OAI.Combinatorics.CliqueFree.Splitting
+public import OAI.Combinatorics.CliqueFree.WalkCoupling
+public import OAI.Combinatorics.CliqueFree.FiniteCoupling
+
+@[expose] public section
 
 namespace OAI
 

@@ -1,5 +1,9 @@
-import OAI.Combinatorics.CliqueFree.VertexSplitting
-import OAI.Combinatorics.CliqueFree.Peeling
+module
+
+public import OAI.Combinatorics.CliqueFree.VertexSplitting
+public import OAI.Combinatorics.CliqueFree.Peeling
+
+@[expose] public section
 
 namespace OAI
 

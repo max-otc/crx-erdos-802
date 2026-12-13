@@ -1,4 +1,8 @@
-import OAI.Combinatorics.CliqueFree.DisjointCross
+module
+
+public import OAI.Combinatorics.CliqueFree.DisjointCross
+
+@[expose] public section
 
 namespace OAI
 

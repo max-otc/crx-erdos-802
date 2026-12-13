@@ -1,6 +1,10 @@
-import OAI.Combinatorics.CliqueFree.Deletion
-import OAI.Combinatorics.CliqueFree.CrossBound
-import OAI.Combinatorics.CliqueFree.TriangleBound
+module
+
+public import OAI.Combinatorics.CliqueFree.Deletion
+public import OAI.Combinatorics.CliqueFree.CrossBound
+public import OAI.Combinatorics.CliqueFree.TriangleBound
+
+@[expose] public section
 
 namespace OAI
 

@@ -1,4 +1,8 @@
-import OAI.Combinatorics.CliqueFree.SplittingLoss
+module
+
+public import OAI.Combinatorics.CliqueFree.SplittingLoss
+
+@[expose] public section
 
 namespace OAI
 

@@ -1,5 +1,9 @@
-import OAI.Combinatorics.CliqueFree.Projection
-import OAI.Combinatorics.CliqueFree.FiniteCoupling
+module
+
+public import OAI.Combinatorics.CliqueFree.Projection
+public import OAI.Combinatorics.CliqueFree.FiniteCoupling
+
+@[expose] public section
 
 namespace OAI
 

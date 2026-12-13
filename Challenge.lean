@@ -1,5 +1,9 @@
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Mathlib.Combinatorics.SimpleGraph.Extremal.Turan
+module
+
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Extremal.Turan
+
+@[expose] public section
 
 /-!
 # Erdős Problem 802

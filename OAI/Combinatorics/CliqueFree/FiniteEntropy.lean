@@ -1,4 +1,9 @@
-import OAI.Combinatorics.CliqueFree.Model
+module
+
+public import OAI.Combinatorics.CliqueFree.Model
+import all Mathlib.Analysis.SpecialFunctions.BinaryEntropy
+
+@[expose] public section
 
 namespace OAI
 

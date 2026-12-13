@@ -1,5 +1,9 @@
-import OAI.Combinatorics.CliqueFree.FiniteEntropy
-import OAI.Combinatorics.CliqueFree.WeightedGraph
+module
+
+public import OAI.Combinatorics.CliqueFree.FiniteEntropy
+public import OAI.Combinatorics.CliqueFree.WeightedGraph
+
+@[expose] public section
 
 namespace OAI
 

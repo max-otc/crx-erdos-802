@@ -1,4 +1,8 @@
-import OAI.Combinatorics.CliqueFree.LocalWalk
+module
+
+public import OAI.Combinatorics.CliqueFree.LocalWalk
+
+@[expose] public section
 
 namespace OAI
 

@@ -1,4 +1,8 @@
-import OAI.Combinatorics.CliqueFree.FiniteEntropy
+module
+
+public import OAI.Combinatorics.CliqueFree.FiniteEntropy
+
+@[expose] public section
 
 namespace OAI
 

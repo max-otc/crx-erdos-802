@@ -1,4 +1,8 @@
-import OAI.Combinatorics.CliqueFree.Projection
+module
+
+public import OAI.Combinatorics.CliqueFree.Projection
+
+@[expose] public section
 
 namespace OAI
 

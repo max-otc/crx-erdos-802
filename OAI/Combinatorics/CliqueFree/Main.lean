@@ -1,4 +1,8 @@
-import OAI.Combinatorics.CliqueFree.MaxDegree
+module
+
+public import OAI.Combinatorics.CliqueFree.MaxDegree
+
+@[expose] public section
 
 namespace OAI
 

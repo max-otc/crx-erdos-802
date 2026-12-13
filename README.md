@@ -10,7 +10,7 @@ Lean-checked proof of Erdős Problem #802 (formal-conjectures `Erdos802.erdos_80
 
 **Credit.** The conjecture is due to Ajtai, Erdős, Komlós and Szemerédi (1981), who proved the log log bound; Shearer (1995) proved the bound with an extra log log factor. The log t / t bound is OpenAI's openai/math result; the Lean here only connects it to the formal-conjectures statement.
 
-**Build.** Lean v4.35.0-rc2, Mathlib `065356127b1d`: `lake exe cache get && lake build`. The 31 files under `OAI/` are the import closure of `OAI.Combinatorics.CliqueFree.Main`, copied unchanged from openai/math; `OAI/SHA256SUMS` lists them.
+**Build.** Lean v4.35.0-rc2, Mathlib `065356127b1d`: `lake exe cache get && lake build`. The 31 files under `OAI/` are the import closure of `OAI.Combinatorics.CliqueFree.Main`, from openai/math, ported to the Lean module system with bodies unchanged (`OAI/PATCHES.md`). `OAI/SHA256SUMS` lists the files as shipped, `OAI/SHA256SUMS.upstream` the upstream hashes.
 
 **License.** Apache-2.0. The files under `OAI/` are from openai/math, Apache-2.0 (`OAI/LICENSE`).
 

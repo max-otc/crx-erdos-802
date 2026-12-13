@@ -1,5 +1,9 @@
-import OAI.Combinatorics.CliqueFree.Reach
-import OAI.Combinatorics.CliqueFree.FiniteKernel
+module
+
+public import OAI.Combinatorics.CliqueFree.Reach
+public import OAI.Combinatorics.CliqueFree.FiniteKernel
+
+@[expose] public section
 
 namespace OAI
 

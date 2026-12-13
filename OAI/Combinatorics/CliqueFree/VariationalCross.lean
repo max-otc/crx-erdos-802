@@ -1,5 +1,9 @@
-import OAI.Combinatorics.CliqueFree.Optimizer
-import OAI.Combinatorics.CliqueFree.SparseMultipliers
+module
+
+public import OAI.Combinatorics.CliqueFree.Optimizer
+public import OAI.Combinatorics.CliqueFree.SparseMultipliers
+
+@[expose] public section
 
 namespace OAI
 

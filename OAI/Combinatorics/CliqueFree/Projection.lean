@@ -1,4 +1,8 @@
-import OAI.Combinatorics.CliqueFree.TriangleState
+module
+
+public import OAI.Combinatorics.CliqueFree.TriangleState
+
+@[expose] public section
 
 namespace OAI
 

@@ -1,5 +1,9 @@
-import OAI.Combinatorics.CliqueFree.EdgeState
-import OAI.Combinatorics.CliqueFree.VariationalCross
+module
+
+public import OAI.Combinatorics.CliqueFree.EdgeState
+public import OAI.Combinatorics.CliqueFree.VariationalCross
+
+@[expose] public section
 
 namespace OAI
 

@@ -1,4 +1,8 @@
-import OAI.Combinatorics.CliqueFree.MultiplierLaw
+module
+
+public import OAI.Combinatorics.CliqueFree.MultiplierLaw
+
+@[expose] public section
 
 namespace OAI
 

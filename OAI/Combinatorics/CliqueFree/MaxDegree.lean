@@ -1,4 +1,8 @@
-import OAI.Combinatorics.CliqueFree.IndependentSet
+module
+
+public import OAI.Combinatorics.CliqueFree.IndependentSet
+
+@[expose] public section
 
 namespace OAI
 

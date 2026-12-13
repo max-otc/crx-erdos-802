@@ -1,5 +1,9 @@
-import OAI.Combinatorics.CliqueFree.WalkEntropy
-import OAI.Combinatorics.CliqueFree.TriangleState
+module
+
+public import OAI.Combinatorics.CliqueFree.WalkEntropy
+public import OAI.Combinatorics.CliqueFree.TriangleState
+
+@[expose] public section
 
 namespace OAI
 

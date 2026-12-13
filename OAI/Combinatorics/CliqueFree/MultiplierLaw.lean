@@ -1,5 +1,9 @@
-import OAI.Combinatorics.CliqueFree.Lottery
-import OAI.Combinatorics.CliqueFree.Optimizer
+module
+
+public import OAI.Combinatorics.CliqueFree.Lottery
+public import OAI.Combinatorics.CliqueFree.Optimizer
+
+@[expose] public section
 
 namespace OAI
 

@@ -1,4 +1,8 @@
-import OAI.Combinatorics.CliqueFree.Packing
+module
+
+public import OAI.Combinatorics.CliqueFree.Packing
+
+@[expose] public section
 
 namespace OAI
 
